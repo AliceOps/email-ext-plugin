@@ -18,7 +18,7 @@ public class JellyTemplateConfig extends Config {
     public static final class JellyTemplateConfigProvider extends AbstractConfigProviderImpl {
 
         public JellyTemplateConfigProvider() {
-            //load();
+            load();
         }
 
         @Override
@@ -28,7 +28,7 @@ public class JellyTemplateConfig extends Config {
 
         @Override
         public String getDisplayName() {
-            return "Extended Email Publisher Jelly Template ";
+            return Messages.JellyTemplateConfigProvider_DisplayName();
         }
 
         @Override
